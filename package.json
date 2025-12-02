@@ -1,0 +1,36 @@
+{
+  "name": "mcp-code-analyzer",
+  "version": "1.0.0",
+  "description": "A tool to analyze JavaScript, TypeScript, and React code using ESLint within an MCP server and HTTP API.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "code",
+    "analyzer",
+    "eslint",
+    "javascript",
+    "typescript",
+    "linter",
+    "api"
+  ],
+  "author": "Pratham Darji",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pratham-prog861/mcp-code-analyzer.git"
+  },
+  "homepage": "https://github.com/pratham-prog861/mcp-code-analyzer#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.23.0",
+    "eslint": "^9.39.1",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
